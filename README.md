@@ -1,4 +1,4 @@
 # ducker
 
-Name: Dhruv Bhatia
-CCID: dbhatia2
+**Name:** Dhruv Bhatia <br>
+**CCID:** dbhatia2
