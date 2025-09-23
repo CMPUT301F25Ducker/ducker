@@ -1,4 +1,4 @@
 # ducker
-| Name of Member   | CCID     |
-|------------------|----------|
-| Muhammad Murtaza | mmurtaz1 |
+
+Name: `Muhammad Murtaza`
+CCID: `mmurtaz1`
