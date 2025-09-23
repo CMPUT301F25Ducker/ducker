@@ -1,5 +1,5 @@
 package com.example.ducker;
 
-public class Dodecahedron {
+public class Dodecahedron extends Shape{
 
 }
