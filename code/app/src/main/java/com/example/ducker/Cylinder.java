@@ -1,4 +1,5 @@
 package com.example.ducker;
+import com.example.ducker.Shape;
 
-public class Cylinder {
+public class Cylinder extends Shape{
 }
