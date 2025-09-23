@@ -1,4 +1,3 @@
 # ducker
 
-Name : Tabish Khan
-CCID : Tabish2
+Name : Tabish Khan                                                                                                                                                                                        CCID : Tabish2
